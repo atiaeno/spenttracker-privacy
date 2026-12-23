@@ -1,0 +1,14 @@
+<!doctype html>
+<!-- © Atia Hegazy — atiaeno.com -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>Return to SpentTracker</title>
+<style>body{font-family:system-ui,sans-serif;text-align:center;padding:48px 16px;color:#111a39}a{display:inline-block;padding:14px 24px;border-radius:10px;background:#073b91;color:#fff;text-decoration:none;font-weight:700}</style>
+<p><a id="open" href="spenttracker://openrouter">العودة إلى SpentTracker · Return to SpentTracker</a></p>
+<script>
+  const code = new URLSearchParams(location.search).get('code');
+  if (code) {
+    const link = 'spenttracker://openrouter?code=' + encodeURIComponent(code);
+    document.getElementById('open').href = link;
+    location.replace(link);
+  }
+</script>
