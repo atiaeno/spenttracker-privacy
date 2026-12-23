@@ -1,0 +1,92 @@
+<!doctype html>
+<!-- © Atia Hegazy — atiaeno.com -->
+<html lang="en" data-lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpentTracker support</title>
+<meta name="description" content="Help with SpentTracker: voice entry, reminders, backups and deleting your data. Contact us by email.">
+<link rel="canonical" href="https://atiaeno.github.io/spenttracker-privacy/support.html">
+<link rel="icon" href="site/icon.png">
+<link rel="apple-touch-icon" href="site/icon.png">
+<meta property="og:title" content="SpentTracker support">
+<meta property="og:description" content="Help with SpentTracker: voice entry, reminders, backups and deleting your data. Contact us by email.">
+<meta property="og:image" content="https://atiaeno.github.io/spenttracker-privacy/site/icon.png">
+<meta name="theme-color" content="#073B91">
+<style>
+@font-face{font-family:Tajawal;font-weight:500;font-display:swap;src:url(site/tajawal-500.ttf)}
+@font-face{font-family:Tajawal;font-weight:700;font-display:swap;src:url(site/tajawal-700.ttf)}
+@font-face{font-family:Tajawal;font-weight:800;font-display:swap;src:url(site/tajawal-800.ttf)}
+:root{--ink:#111A39;--muted:#526078;--blue:#073B91;--accent:#086AC4;--sun:#FFC847;--bg:#F7F9FC;--line:#E2E7F0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font:500 17px/1.75 Tajawal,system-ui,sans-serif;color:var(--ink);background:var(--bg) url(site/bg.webp) repeat;background-size:360px}
+html[data-lang=en] .only[lang=ar],html[data-lang=ar] .only[lang=en]{display:none}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+header{background:var(--blue);color:#fff;border-bottom:6px solid #052a68;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;inset-inline-start:-80px;bottom:-190px;width:520px;height:260px;border-radius:50%;background:#0B6E99;opacity:.75}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-top:14px;position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:18px;margin-inline-end:auto}
+.brand img{width:40px;height:40px;border-radius:10px}
+nav{display:flex;gap:6px}
+nav a,.lang button{font:700 15px/1 Tajawal,system-ui,sans-serif;padding:10px 14px;border-radius:8px;text-decoration:none;color:#fff;border:1.5px solid rgba(255,255,255,.3);background:transparent;cursor:pointer}
+nav a:hover,.lang button:hover{background:rgba(255,255,255,.14)}
+nav a[aria-current=page]{background:#fff;color:var(--blue);border-color:#fff}
+.lang{display:flex;gap:6px}
+html[data-lang=en] .lang [data-set=en],html[data-lang=ar] .lang [data-set=ar]{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.hero{display:flex;align-items:center;gap:24px;padding-top:30px;padding-bottom:34px;position:relative;z-index:1}
+.hero .words{flex:1}
+h1{font-size:clamp(26px,5vw,36px);line-height:1.3;font-weight:800}
+.hero p{margin-top:8px;max-width:52ch;opacity:.92}
+.hero img{width:clamp(96px,22vw,190px);height:auto}
+.cta{display:inline-block;margin-top:18px;background:var(--sun);color:var(--ink);font-weight:800;text-decoration:none;padding:12px 22px;border-radius:8px;border-bottom:4px solid #E5A52A}
+.cta:active{transform:translateY(2px);border-bottom-width:2px}
+main.wrap{padding-top:24px;padding-bottom:28px}
+.card{background:#fff;border:1.5px solid rgba(17,26,57,.14);border-bottom:6px solid rgba(17,26,57,.24);border-radius:12px;box-shadow:0 7px 14px rgba(17,26,57,.1)}
+.facts{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-bottom:24px}
+.facts .card{padding:16px 18px}
+.facts .card:nth-child(1){background:#D9EDB4}.facts .card:nth-child(2){background:#E6F3F7}.facts .card:nth-child(3){background:#FFE4D6}
+.facts b{display:block;font-size:18px;font-weight:800}
+h2{font-size:21px;line-height:1.4;font-weight:800;color:var(--blue)}
+section.card{padding:18px 20px;margin-bottom:14px;scroll-margin-top:12px}
+section.card p{margin-top:6px;max-width:68ch}
+.group{margin:26px 0 12px}
+details{margin-bottom:10px}
+summary{cursor:pointer;list-style:none;display:flex;gap:12px;align-items:center;padding:14px 18px;font-weight:700}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-inline-start:auto;font-size:24px;line-height:1;color:var(--accent);font-weight:800}
+details[open] summary::after{content:"−"}
+details p{padding:0 18px 16px;max-width:68ch}
+.contact{margin-top:28px;padding:22px 20px;background:var(--blue);color:#fff}
+.contact h2{color:#fff}.contact a:not(.cta){color:#fff}
+.contact p{margin-top:6px}
+footer{padding:0 16px 32px;text-align:center;color:var(--muted);font-size:15px}
+@media (max-width:520px){.hero{flex-direction:column-reverse;align-items:flex-start;gap:10px}.hero img{align-self:center}.brand{width:100%}nav{margin-inline-end:auto}}
+</style>
+<script>
+  // Shows the reader's language; the buttons switch it. "#ar" or "#en" in the address wins.
+  function setLang(l) {
+    var d = document.documentElement;
+    d.lang = d.dataset.lang = l;
+    d.dir = l === 'ar' ? 'rtl' : 'ltr';
+  }
+  setLang(location.hash === '#ar' || (location.hash !== '#en' && /^ar/.test(navigator.language)) ? 'ar' : 'en');
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="./"><img src="site/icon.webp" alt="" width="40" height="40">SpentTracker</a>
+    <nav><a href="./"><span class="only" lang="en">Privacy</span><span class="only" lang="ar">الخصوصية</span></a><a href="support.html" aria-current="page"><span class="only" lang="en">Support</span><span class="only" lang="ar">الدعم</span></a></nav>
+    <div class="lang"><button type="button" data-set="en" onclick="setLang('en')">EN</button><button type="button" data-set="ar" onclick="setLang('ar')">عربي</button></div>
+  </div>
+  <div class="wrap hero"><div class="words"><h1><span class="only" lang="en">How can we help?</span><span class="only" lang="ar">كيف نساعدك؟</span></h1><p><span class="only" lang="en">Answers to common questions, and an email that reaches the developer.</span><span class="only" lang="ar">إجابات الأسئلة الشائعة، وبريد يصل إلى المطوّر مباشرة.</span></p><a class="cta" href="mailto:contact@atiaeno.com?subject=SpentTracker"><span class="only" lang="en">Email us</span><span class="only" lang="ar">راسلنا</span></a></div><img src="site/mascot.webp" alt="" width="190" height="190"></div>
+</header>
+<main class="wrap"><div class="only" lang="en" dir="ltr"><h2 class="group">Adding expenses</h2><details class="card"><summary>How do I record a purchase by voice?</summary><p>Tap the microphone and say it, for example “2 kilos of meat for 760 and bread for 20”. Check the items, then confirm. You can also type the sentence.</p></details><details class="card"><summary>The microphone does not work</summary><p>Allow the microphone and speech recognition for SpentTracker in your phone settings, then try again. Speech recognition may need an internet connection.</p></details><details class="card"><summary>A price or quantity is wrong</summary><p>Correct it on the card before saving. Saying the price right after each item helps, and so does “per kilo” when you mean the price of one.</p></details><details class="card"><summary>Does it work without internet?</summary><p>Yes. Your records, reports and typing work offline. Without a connection the smart assistant cannot answer, so the sentence is read by simpler rules on your phone.</p></details><h2 class="group">Bills and budgets</h2><details class="card"><summary>I did not get a reminder</summary><p>Allow notifications for SpentTracker in your phone settings and turn notifications on in Profile. Check the reminder time there.</p></details><details class="card"><summary>How do I mark a bill as paid?</summary><p>Tick it in the bills list on the home page or on the Bills page.</p></details><h2 class="group">Your data</h2><details class="card"><summary>How do I move to a new phone?</summary><p>On the old phone open Profile and choose Save a backup. Keep the file, then choose Restore a backup on the new phone.</p></details><details class="card"><summary>I deleted the app. Can my data come back?</summary><p>Only from a backup file you saved. Your data is kept on your phone, so we have no copy.</p></details><details class="card"><summary>How do I delete everything?</summary><p>Open Profile and press Delete all my data twice.</p></details><details class="card"><summary>How do I protect the app?</summary><p>Turn on Lock the app in Profile to open it with your face or fingerprint. The eye button on the home page hides amounts.</p></details></div><div class="only" lang="ar" dir="rtl"><h2 class="group">تسجيل المصروفات</h2><details class="card"><summary>كيف أسجل مشتريات بالصوت؟</summary><p>اضغط على الميكروفون وقل مثلًا: «2 كيلو لحم بـ 760 وخبز بـ 20». راجع الأصناف ثم أكّد. ويمكنك كتابة الجملة أيضًا.</p></details><details class="card"><summary>الميكروفون لا يعمل</summary><p>اسمح للتطبيق باستخدام الميكروفون والتعرف على الكلام من إعدادات الهاتف ثم أعد المحاولة. وقد يحتاج التعرف على الكلام إلى اتصال بالإنترنت.</p></details><details class="card"><summary>السعر أو الكمية غير صحيحة</summary><p>صححها في البطاقة قبل الحفظ. يساعد أن تذكر السعر بعد كل صنف مباشرة، وأن تقول «الكيلو بـ» إذا قصدت سعر الوحدة.</p></details><details class="card"><summary>هل يعمل دون إنترنت؟</summary><p>نعم. سجلاتك وتقاريرك والكتابة تعمل دون اتصال. ولا يستطيع المساعد الذكي الرد دون اتصال، فتُقرأ الجملة بقواعد أبسط على هاتفك.</p></details><h2 class="group">الفواتير والميزانية</h2><details class="card"><summary>لم يصلني تذكير</summary><p>اسمح بإشعارات التطبيق من إعدادات الهاتف، وفعّل الإشعارات من «حسابي»، وتأكد من ساعة التذكير.</p></details><details class="card"><summary>كيف أعلّم فاتورة على أنها مدفوعة؟</summary><p>ضع العلامة بجانبها في قائمة الفواتير بالصفحة الرئيسية أو في صفحة الفواتير.</p></details><h2 class="group">بياناتك</h2><details class="card"><summary>كيف أنتقل إلى هاتف جديد؟</summary><p>في الهاتف القديم افتح «حسابي» واختر «حفظ نسخة احتياطية»، ثم اختر «استعادة من نسخة» في الهاتف الجديد.</p></details><details class="card"><summary>حذفت التطبيق، هل تعود بياناتي؟</summary><p>من ملف نسخة احتياطية حفظته فقط. بياناتك محفوظة على هاتفك، ولا توجد لدينا نسخة منها.</p></details><details class="card"><summary>كيف أحذف كل شيء؟</summary><p>افتح «حسابي» واضغط «احذف كل بياناتي» مرتين.</p></details><details class="card"><summary>كيف أحمي التطبيق؟</summary><p>فعّل «قفل التطبيق بالبصمة» من «حسابي» ليفتح ببصمة الوجه أو الإصبع. وزر العين في الصفحة الرئيسية يخفي المبالغ.</p></details></div>
+<div class="card contact"><h2><span class="only" lang="en">Still stuck?</span><span class="only" lang="ar">ما زلت تواجه مشكلة؟</span></h2><p><span class="only" lang="en">Write to</span><span class="only" lang="ar">اكتب إلى</span> <a href="mailto:contact@atiaeno.com" dir="ltr">contact@atiaeno.com</a>. <span class="only" lang="en">Say which phone you use and what happened. Do not send passwords or bank details.</span><span class="only" lang="ar">اذكر نوع هاتفك وما الذي حدث. لا ترسل كلمات مرور أو بيانات بنكية.</span></p></div></main>
+<footer>SpentTracker · Atia Hegazy · <a href="https://atiaeno.com">atiaeno.com</a> · <a href="mailto:contact@atiaeno.com" dir="ltr">contact@atiaeno.com</a></footer>
+</body>
+</html>
